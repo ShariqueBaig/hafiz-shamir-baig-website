@@ -1,4 +1,4 @@
-Hafiz Shamir Baig — Website Assets Guide
+Hafiz Shamir Baig: Website Assets Guide
 ========================================
 
 1. Adding Hafiz Shamir Baig's Portrait Photo Later
