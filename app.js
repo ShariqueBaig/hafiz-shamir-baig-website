@@ -180,6 +180,9 @@
     const deskImg = document.getElementById("desk-img");
     if (deskImg) deskImg.alt = t.method.imageAlt;
 
+    const portraitImg = document.getElementById("about-portrait-img");
+    if (portraitImg) portraitImg.alt = t.brandName;
+
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       const active = btn.getAttribute("data-lang") === lang;
       btn.classList.toggle("is-active", active);

@@ -903,6 +903,7 @@ main.is-switching {
   border: 1.5px solid var(--border-gold);
   border-radius: var(--radius-arch);
   box-shadow: var(--shadow-md);
+  overflow: hidden;
 }
 
 .portrait-placeholder {
@@ -924,7 +925,15 @@ main.is-switching {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center 15%;
   border-radius: 170px 170px 10px 10px;
+  transition: transform 280ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .portrait-frame:hover .about-portrait-img {
+    transform: scale(1.02);
+  }
 }
 
 .portrait-ornament {
