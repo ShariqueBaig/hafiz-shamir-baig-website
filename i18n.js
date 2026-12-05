@@ -20,11 +20,11 @@ const SITE_CONFIG = {
 
 const TRANSLATIONS = {
   ur: {
-    metaTitle: "حافظ شامیر بیگ | آن لائن قرآن، ناظرہ، تجوید اور عربی زبان کی تعلیم",
-    metaDescription: "حافظ شامیر بیگ کے ساتھ دنیا بھر سے بچوں اور بڑوں کے لیے آن لائن ناظرہ قرآن مع تجوید، نورانی قاعدہ، حفظِ قرآن اور عربی زبان کی انفرادی و گروپ کلاسز۔ مفت آزمائشی کلاس بک کریں۔",
+    metaTitle: "حافظ شامیر بیگ | آن لائن قرآن، ناظرہ، تجوید اور نورانی قاعدہ",
+    metaDescription: "حافظ شامیر بیگ کے ساتھ دنیا بھر سے بچوں اور بڑوں کے لیے آن لائن ناظرہ قرآن مع تجوید اور نورانی قاعدہ کی انفرادی و گروپ کلاسز۔ مفت آزمائشی کلاس بک کریں۔",
     skipLink: "اصل مواد پر جائیں",
     brandName: "حافظ شامیر بیگ",
-    brandTag: "آن لائن قرآن و عربی اکیڈمی",
+    brandTag: "آن لائن قرآن و تجوید اکیڈمی",
 
     nav: {
       courses: "کورسز",
@@ -37,9 +37,9 @@ const TRANSLATIONS = {
 
     hero: {
       bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-      eyebrow: "آن لائن قرآن، تجوید اور عربی زبان کی تعلیم",
+      eyebrow: "آن لائن ناظرہ قرآن، تجوید اور نورانی قاعدہ کی تعلیم",
       title: "قرآنِ کریم تجوید اور ادب کے ساتھ گھر بیٹھے سیکھیں",
-      subtitle: "حافظ شامیر بیگ کی زیرِ نگرانی بچوں اور بڑوں کے لیے ناظرہ قرآن مع تجوید، نورانی قاعدہ، حفظِ قرآن اور عربی زبان کی انفرادی (1-on-1) اور مختصر گروپ کلاسز، دنیا بھر کے اوقات کے مطابق۔",
+      subtitle: "حافظ شامیر بیگ کی زیرِ نگرانی بچوں اور بڑوں کے لیے ناظرہ قرآن مع تجوید اور نورانی قاعدہ کی انفرادی (1-on-1) اور مختصر گروپ کلاسز، دنیا بھر کے اوقات کے مطابق۔",
       ctaPrimary: "مفت آزمائشی کلاس بک کریں",
       ctaWhatsapp: "واٹس ایپ پر رابطہ کریں",
       fact1Label: "تعلیمی انداز",
@@ -61,7 +61,7 @@ const TRANSLATIONS = {
     courses: {
       eyebrow: "ہمارے نصاب",
       title: "ہر عمر اور سطح کے لیے منظم آن لائن کورسز",
-      subtitle: "بنیادی حروفِ تہجی سے لے کر کامل تجوید، حفظِ قرآن اور عربی فہم تک، ہر طالب علم کی رفتار اور ضرورت کے مطابق تدریس۔",
+      subtitle: "بنیادی حروفِ تہجی اور نورانی قاعدہ سے لے کر کامل تجوید کے ساتھ ناظرہ قرآن تک، ہر طالب علم کی رفتار اور ضرورت کے مطابق تدریس۔",
       cta: "مفت آزمائشی کلاس لیں",
       duasNoteTitle: "مسنون دعائیں اور بنیادی دینیات شامل ہیں",
       duasNoteBody: "بچوں کے ہر کورس کے ساتھ روزمرہ کی مسنون دعائیں، کلمے، نماز کا عملی طریقہ اور بنیادی اسلامی آداب محبت اور شفقت کے ساتھ سکھائے جاتے ہیں۔",
@@ -93,34 +93,6 @@ const TRANSLATIONS = {
           refArabic: "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
           refTranslation: "اور بے شک ہم نے قرآن کو سمجھنے کے لیے آسان کر دیا ہے، تو کیا کوئی نصیحت حاصل کرنے والا ہے؟",
           refCitation: "سورۃ القمر ۵۴:۱۷"
-        },
-        {
-          id: "hifz",
-          badge: "انفرادی نگرانی • منظم نظام",
-          title: "حفظِ قرآنِ کریم",
-          desc: "روزانہ نیا سبق، سبقی اور منزل کے منظم نظام کے ذریعے مکمل قرآن یا منتخب سورتوں کا پائیدار حفظ۔",
-          points: [
-            "طالب علم کی یادداشت کے مطابق روزانہ کا متوازن ہدف",
-            "پرانی منزل اور سبقی کی باقاعدہ دہرائی",
-            "والدین کے لیے ماہانہ کارکردگی اور پیش رفت کی رپورٹ"
-          ],
-          refArabic: "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ",
-          refTranslation: "قرآن کا ماہر (حافظ و قاری) معزز اور نیک فرشتوں کے ساتھ ہوگا۔",
-          refCitation: "صحیح مسلم: ۷۹۸"
-        },
-        {
-          id: "arabic",
-          badge: "طلبہ اور بالغ افراد • فہمِ قرآن",
-          title: "عربی زبان اور بنیادی گرائمر",
-          desc: "قرآنِ مجید اور روزمرہ گفتگو کو سمجھنے کے لیے عربی الفاظ، صرف و نحو اور جملہ سازی کی آسان اور عملی تعلیم۔",
-          points: [
-            "قرآنی الفاظ کے ذخیرے اور بنیادی معانی کی پہچان",
-            "عربی گرائمر (صرف و نحو) کی سادہ اور مرحلہ وار تفہیم",
-            "آیاتِ قرآنیہ اور احادیث کو براہِ راست سمجھنے کی مشق"
-          ],
-          refArabic: "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
-          refTranslation: "بے شک ہم نے اس کو عربی قرآن بنا کر نازل کیا ہے تاکہ تم سمجھ سکو۔",
-          refCitation: "سورۃ یوسف ۱۲:۲"
         }
       ]
     },
@@ -128,10 +100,10 @@ const TRANSLATIONS = {
     about: {
       eyebrow: "استاد کا تعارف",
       title: "حافظ شامیر بیگ: شفقت، ادب اور نظم کے ساتھ تدریس",
-      bio1: "حافظ شامیر بیگ قرآنِ کریم، تجوید اور عربی زبان کی تدریس کے لیے وقف ایک سنجیدہ اور بااخلاق معلم ہیں۔ ان کا مقصد یہ ہے کہ دنیا کے کسی بھی کونے میں رہنے والے بچے اور بڑے، چاہے ان کا تعلق پاکستان سے ہو یا یورپ، برطانیہ، امریکہ یا خلیجی ممالک سے، مستند اور پرسکون ماحول میں اللہ کی کتاب سیکھ سکیں۔",
+      bio1: "حافظ شامیر بیگ قرآنِ کریم، ناظرہ، تجوید اور نورانی قاعدہ کی تدریس کے لیے وقف ایک سنجیدہ اور بااخلاق معلم ہیں۔ ان کا مقصد یہ ہے کہ دنیا کے کسی بھی کونے میں رہنے والے بچے اور بڑے، چاہے ان کا تعلق پاکستان سے ہو یا یورپ، برطانیہ، امریکہ یا خلیجی ممالک سے، مستند اور پرسکون ماحول میں اللہ کی کتاب سیکھ سکیں۔",
       bio2: "ہر کلاس میں طالب علم کی عمر، مزاج اور سیکھنے کی رفتار کا خاص خیال رکھا جاتا ہے۔ بچوں کے ساتھ صبر و محبت اور بڑوں کے ساتھ وقار و سہولت کے ساتھ سبق پڑھایا جاتا ہے تاکہ تلاوت میں اعتماد اور دینی شوق پیدا ہو۔",
       portraitLabel: "حافظ شامیر بیگ",
-      portraitSub: "معلمِ قرآن، تجوید و عربی زبان",
+      portraitSub: "معلمِ قرآن، ناظرہ و تجوید",
       portraitNote: "تصویر جلد شامل کی جائے گی",
       highlights: [
         {
@@ -246,9 +218,7 @@ const TRANSLATIONS = {
         courseLabel: "کورس منتخب کریں *",
         courseOptions: {
           nazra: "ناظرہ قرآن مع تجوید",
-          qaida: "نورانی قاعدہ (ابتدائی)",
-          hifz: "حفظِ قرآنِ کریم",
-          arabic: "عربی زبان اور گرائمر"
+          qaida: "نورانی قاعدہ (ابتدائی)"
         },
         formatLabel: "کلاس کی نوعیت",
         formatOptions: {
@@ -279,21 +249,21 @@ const TRANSLATIONS = {
     footer: {
       duaArabic: "رَبِّ زِدْنِي عِلْمًا",
       duaTranslation: "اے میرے رب! میرے علم میں اضافہ فرما۔ (سورۃ طٰہٰ ۲۰:۱۱۴)",
-      aboutShort: "حافظ شامیر بیگ: دنیا بھر میں بچوں اور بڑوں کے لیے آن لائن ناظرہ، تجوید، نورانی قاعدہ، حفظِ قرآن اور عربی زبان کی معیاری تعلیم۔",
+      aboutShort: "حافظ شامیر بیگ: دنیا بھر میں بچوں اور بڑوں کے لیے آن لائن ناظرہ قرآن، تجوید اور نورانی قاعدہ کی معیاری تعلیم۔",
       quickLinks: "اہم روابط",
       languagesTitle: "زبان منتخب کریں",
       copyright: "© ۲۰۲۶ حافظ شامیر بیگ آن لائن قرآن اکیڈمی۔ جملہ حقوق محفوظ ہیں۔"
     },
 
-    whatsappPrefill: "السلام علیکم حافظ شامیر بیگ! میں آن لائن قرآن/عربی کی مفت آزمائشی کلاس کے بارے میں معلومات لینا چاہتا/چاہتی ہوں۔"
+    whatsappPrefill: "السلام علیکم حافظ شامیر بیگ! میں آن لائن ناظرہ قرآن / نورانی قاعدہ کی مفت آزمائشی کلاس کے بارے میں معلومات لینا چاہتا/چاہتی ہوں۔"
   },
 
   en: {
-    metaTitle: "Hafiz Shamir Baig | Online Quran, Tajweed, Noorani Qaida & Arabic Classes",
-    metaDescription: "Learn Nazra Quran with Tajweed, Noorani Qaida, Hifz-ul-Quran, and Arabic Language online with Hafiz Shamir Baig. 1-on-1 and small group classes for kids and adults worldwide.",
+    metaTitle: "Hafiz Shamir Baig | Online Nazra Quran, Tajweed & Noorani Qaida Classes",
+    metaDescription: "Learn Nazra Quran with Tajweed and Noorani Qaida online with Hafiz Shamir Baig. 1-on-1 and small group classes for kids and adults worldwide.",
     skipLink: "Skip to main content",
     brandName: "Hafiz Shamir Baig",
-    brandTag: "Online Quran & Arabic Academy",
+    brandTag: "Online Quran & Tajweed Academy",
 
     nav: {
       courses: "Courses",
@@ -306,9 +276,9 @@ const TRANSLATIONS = {
 
     hero: {
       bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-      eyebrow: "Online Quran, Tajweed & Arabic Instruction",
+      eyebrow: "Online Nazra Quran, Tajweed & Noorani Qaida",
       title: "Learn the Holy Quran with Proper Tajweed from Home",
-      subtitle: "Structured 1-on-1 and small group online classes with Hafiz Shamir Baig for kids and adults worldwide, covering Nazra Quran & Tajweed, Noorani Qaida, Hifz, and Arabic.",
+      subtitle: "Structured 1-on-1 and small group online classes with Hafiz Shamir Baig for kids and adults worldwide, covering Nazra Quran with Tajweed and Noorani Qaida.",
       ctaPrimary: "Book a Free Trial Class",
       ctaWhatsapp: "Message on WhatsApp",
       fact1Label: "Class Format",
@@ -330,7 +300,7 @@ const TRANSLATIONS = {
     courses: {
       eyebrow: "Curriculum",
       title: "Structured Online Courses for Every Age & Level",
-      subtitle: "From first Arabic letters to fluent Tajweed recitation, memorization, and Quranic Arabic comprehension, paced gently around each student.",
+      subtitle: "From first Arabic letters in Noorani Qaida to fluent Tajweed recitation of the Holy Quran, paced gently around each student.",
       cta: "Book Free Trial",
       duasNoteTitle: "Masnoon Duas & Essential Islamic Manners Included",
       duasNoteBody: "Children's lessons naturally include daily Masnoon Duas, the six Kalimas, practical Salah guidance, and respectful Islamic etiquette.",
@@ -362,34 +332,6 @@ const TRANSLATIONS = {
           refArabic: "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
           refTranslation: "And We have certainly made the Quran easy for remembrance, so is there any who will remember?",
           refCitation: "Surah Al-Qamar 54:17"
-        },
-        {
-          id: "hifz",
-          badge: "Guided Mentorship • Structured Plan",
-          title: "Hifz-ul-Quran (Memorization)",
-          desc: "Memorize the complete Holy Quran or selected Surahs using a proven daily routine of Sabaq (new lesson), Sabqi (recent), and Manzil (revision).",
-          points: [
-            "Balanced daily memorization targets tailored to memory pace",
-            "Consistent revision system so earlier Surahs stay strong",
-            "Monthly progress updates shared directly with parents"
-          ],
-          refArabic: "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ",
-          refTranslation: "The one who is proficient in the Quran will be with the noble and righteous scribe-angels.",
-          refCitation: "Sahih Muslim 798"
-        },
-        {
-          id: "arabic",
-          badge: "Students & Adults • Comprehension",
-          title: "Arabic Language & Grammar",
-          desc: "Understand the language of the Quran and build everyday Arabic fluency through structured vocabulary, Sarf & Nahw, and guided reading.",
-          points: [
-            "High-frequency Quranic vocabulary and root-word patterns",
-            "Clear, accessible Arabic grammar (Nahw & Sarf)",
-            "Direct comprehension of verses, Salah, and short Hadith"
-          ],
-          refArabic: "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
-          refTranslation: "Indeed, We have sent it down as an Arabic Quran that you might understand.",
-          refCitation: "Surah Yusuf 12:2"
         }
       ]
     },
@@ -397,10 +339,10 @@ const TRANSLATIONS = {
     about: {
       eyebrow: "Meet Your Teacher",
       title: "Hafiz Shamir Baig: Teaching with Patience, Adab & Clarity",
-      bio1: "Hafiz Shamir Baig is dedicated to teaching the Holy Quran, Tajweed, and Arabic language in a warm, disciplined, and encouraging online environment. His goal is to help families and learners across the UK, North America, Europe, the Middle East, and Pakistan connect deeply with the Book of Allah.",
+      bio1: "Hafiz Shamir Baig is dedicated to teaching the Holy Quran, Nazra, Tajweed, and Noorani Qaida in a warm, disciplined, and encouraging online environment. His goal is to help families and learners across the UK, North America, Europe, the Middle East, and Pakistan connect deeply with the Book of Allah.",
       bio2: "Every lesson adapts to the student's age, comfort, and pace, combining gentle encouragement for children with structured scholarly rigor for teens and adult learners.",
       portraitLabel: "Hafiz Shamir Baig",
-      portraitSub: "Quran, Tajweed & Arabic Instructor",
+      portraitSub: "Quran, Nazra & Tajweed Instructor",
       portraitNote: "Portrait photo coming soon",
       highlights: [
         {
@@ -515,9 +457,7 @@ const TRANSLATIONS = {
         courseLabel: "Select Course *",
         courseOptions: {
           nazra: "Nazra Quran & Tajweed",
-          qaida: "Noorani Qaida (Beginners)",
-          hifz: "Hifz-ul-Quran (Memorization)",
-          arabic: "Arabic Language & Grammar"
+          qaida: "Noorani Qaida (Beginners)"
         },
         formatLabel: "Class Format",
         formatOptions: {
@@ -548,21 +488,21 @@ const TRANSLATIONS = {
     footer: {
       duaArabic: "رَبِّ زِدْنِي عِلْمًا",
       duaTranslation: "“My Lord, increase me in knowledge.” (Surah Taha 20:114)",
-      aboutShort: "Hafiz Shamir Baig: Online Nazra Quran, Tajweed, Noorani Qaida, Hifz-ul-Quran, and Arabic Language classes for students worldwide.",
+      aboutShort: "Hafiz Shamir Baig: Online Nazra Quran, Tajweed, and Noorani Qaida classes for students worldwide.",
       quickLinks: "Quick Links",
       languagesTitle: "Language",
       copyright: "© 2026 Hafiz Shamir Baig Online Quran Academy. All rights reserved."
     },
 
-    whatsappPrefill: "Assalamu Alaikum Hafiz Shamir Baig! I would like to inquire about a free trial class for online Quran / Arabic learning."
+    whatsappPrefill: "Assalamu Alaikum Hafiz Shamir Baig! I would like to inquire about a free trial class for online Nazra Quran / Noorani Qaida learning."
   },
 
   ar: {
-    metaTitle: "الحافظ شامير بيغ | تعليم القرآن الكريم والتجويد واللغة العربية عبر الإنترنت",
-    metaDescription: "تعلّم قراءة القرآن الكريم بالتجويد، القاعدة النورانية، حفظ القرآن، واللغة العربية عبر الإنترنت مع الحافظ شامير بيغ. دروس فردية وجماعية للأطفال والكبار حول العالم.",
+    metaTitle: "الحافظ شامير بيغ | تعليم القرآن الكريم والتجويد والقاعدة النورانية عبر الإنترنت",
+    metaDescription: "تعلّم قراءة القرآن الكريم بالتجويد والقاعدة النورانية عبر الإنترنت مع الحافظ شامير بيغ. دروس فردية وجماعية للأطفال والكبار حول العالم.",
     skipLink: "الانتقال إلى المحتوى الرئيسي",
     brandName: "الحافظ شامير بيغ",
-    brandTag: "أكاديمية القرآن واللغة العربية",
+    brandTag: "أكاديمية القرآن والتجويد",
 
     nav: {
       courses: "الدورات",
@@ -575,9 +515,9 @@ const TRANSLATIONS = {
 
     hero: {
       bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-      eyebrow: "تعليم القرآن الكريم والتجويد واللغة العربية عبر الإنترنت",
+      eyebrow: "تعليم القرآن الكريم والتجويد والقاعدة النورانية عبر الإنترنت",
       title: "تعلّم كتاب الله بالتجويد والإتقان من منزلك",
-      subtitle: "دروس مباشرة عبر الإنترنت (فردية أو في مجموعات صغيرة) مع الحافظ شامير بيغ للأطفال والكبار حول العالم، في قراءة القرآن بالتجويد، القاعدة النورانية، الحفظ، واللغة العربية.",
+      subtitle: "دروس مباشرة عبر الإنترنت (فردية أو في مجموعات صغيرة) مع الحافظ شامير بيغ للأطفال والكبار حول العالم، في قراءة القرآن بالتجويد والقاعدة النورانية.",
       ctaPrimary: "احجز حصة تجريبية مجانية",
       ctaWhatsapp: "تواصل عبر واتساب",
       fact1Label: "نظام الدروس",
@@ -599,7 +539,7 @@ const TRANSLATIONS = {
     courses: {
       eyebrow: "المناهج الدراسية",
       title: "برامج تعليمية متكاملة لجميع الأعمار والمستويات",
-      subtitle: "من الحروف الهجائية والقاعدة النورانية إلى إتقان التلاوة والحفظ وفهم العربية، بخطة تراعي قدرات كل طالب.",
+      subtitle: "من الحروف الهجائية والقاعدة النورانية إلى إتقان تلاوة القرآن الكريم بالتجويد، بخطة تراعي قدرات كل طالب.",
       cta: "احجز حصة مجانية",
       duasNoteTitle: "الأدعية المسنونة والآداب الإسلامية",
       duasNoteBody: "تشمل دروس الأطفال تعليم الأدعية اليومية المسنونة، وأركان الصلاة، والآداب الإسلامية بأسلوب تربوي محبب.",
@@ -631,34 +571,6 @@ const TRANSLATIONS = {
           refArabic: "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
           refTranslation: "بيان تيسير الله تعالى للقرآن لمن أراد تعلّمه وتدبره.",
           refCitation: "سورة القمر ٥٤:١٧"
-        },
-        {
-          id: "hifz",
-          badge: "متابعة فردية • خطة منظمة",
-          title: "تحفيظ القرآن الكريم",
-          desc: "برنامج منظم لحفظ القرآن الكريم كاملاً أو سوراً مختارة، مع الموازنة بين الحفظ الجديد والمراجعة الدائمة.",
-          points: [
-            "مقدار يومي مناسب لقدرة الطالب واستيعابه",
-            "نظام مراجعة متقن لتثبيت المحفوظ القديم والجديد",
-            "تقارير متابعة شهرية لأولياء الأمور"
-          ],
-          refArabic: "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ",
-          refTranslation: "بشارة عظيمة لمن يتقن قراءة القرآن الكريم وحفظه.",
-          refCitation: "صحيح مسلم: ٧٩٨"
-        },
-        {
-          id: "arabic",
-          badge: "طلاب وكبار • فهم القرآن",
-          title: "اللغة العربية وقواعدها",
-          desc: "تعلّم مفردات القرآن الكريم وقواعد النحو والصرف الأساسية ومهارات الفهم والتعبير باللغة العربية.",
-          points: [
-            "اكتساب المفردات القرآنية الأكثر تكراراً ومعانيها",
-            "شرح ميسّر ومتدرج لقواعد النحو والصرف",
-            "التدرّب على فهم الآيات القرآنية والأحاديث مباشرة"
-          ],
-          refArabic: "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
-          refTranslation: "تأكيد على مكانة اللغة العربية في فهم معاني القرآن.",
-          refCitation: "سورة يوسف ١٢:٢"
         }
       ]
     },
@@ -666,10 +578,10 @@ const TRANSLATIONS = {
     about: {
       eyebrow: "عن المعلم",
       title: "الحافظ شامير بيغ: تعليم برفقٍ وإتقانٍ ووقار",
-      bio1: "يُعنى الحافظ شامير بيغ بتعليم القرآن الكريم وأحكام التجويد واللغة العربية عبر الإنترنت بأسلوب يجمع بين الوضوح والصبر والانضباط، ليتمكن الأطفال والكبار في مختلف دول العالم من تعلّم كتاب الله بيسر وإتقان.",
+      bio1: "يُعنى الحافظ شامير بيغ بتعليم القرآن الكريم وأحكام التجويد والقاعدة النورانية عبر الإنترنت بأسلوب يجمع بين الوضوح والصبر والانضباط، ليتمكن الأطفال والكبار في مختلف دول العالم من تعلّم كتاب الله بيسر وإتقان.",
       bio2: "تُصمَّم كل حصة بما يلائم عمر الطالب ومستواه، مع تشجيعٍ لطيفٍ للصغار ومنهجية واضحة للكبار والمبتدئين.",
       portraitLabel: "الحافظ شامير بيغ",
-      portraitSub: "معلم القرآن والتجويد واللغة العربية",
+      portraitSub: "معلم القرآن الكريم والتجويد",
       portraitNote: "ستُضاف الصورة قريباً",
       highlights: [
         {
@@ -784,9 +696,7 @@ const TRANSLATIONS = {
         courseLabel: "اختر الدورة *",
         courseOptions: {
           nazra: "قراءة القرآن بالتجويد",
-          qaida: "القاعدة النورانية (للمبتدئين)",
-          hifz: "تحفيظ القرآن الكريم",
-          arabic: "اللغة العربية وقواعدها"
+          qaida: "القاعدة النورانية (للمبتدئين)"
         },
         formatLabel: "نظام الدراسة",
         formatOptions: {
@@ -817,12 +727,12 @@ const TRANSLATIONS = {
     footer: {
       duaArabic: "رَبِّ زِدْنِي عِلْمًا",
       duaTranslation: "﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ (سورة طه ٢٠:١١٤)",
-      aboutShort: "الحافظ شامير بيغ: دروس مباشرة عبر الإنترنت في القرآن الكريم، التجويد، القاعدة النورانية، الحفظ، واللغة العربية.",
+      aboutShort: "الحافظ شامير بيغ: دروس مباشرة عبر الإنترنت في القرآن الكريم، التجويد، والقاعدة النورانية.",
       quickLinks: "روابط سريعة",
       languagesTitle: "اللغة",
       copyright: "© ٢٠٢٦ أكاديمية الحافظ شامير بيغ لتعليم القرآن الكريم. جميع الحقوق محفوظة."
     },
 
-    whatsappPrefill: "السلام عليكم أستاذ حافظ شامير بيغ، أود الاستفسار عن حصة تجريبية مجانية لتعلّم القرآن الكريم / اللغة العربية عبر الإنترنت."
+    whatsappPrefill: "السلام عليكم أستاذ حافظ شامير بيغ، أود الاستفسار عن حصة تجريبية مجانية لتعلّم القرآن الكريم والقاعدة النورانية عبر الإنترنت."
   }
 };
