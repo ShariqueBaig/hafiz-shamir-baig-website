@@ -8,9 +8,9 @@
  * 2. Replace `email` with your real email address.
  */
 const SITE_CONFIG = {
-  whatsappNumber: "923000000000", // TODO: Replace with Hafiz Shamir Baig's real WhatsApp number
-  whatsappDisplay: "+92 300 0000000", // TODO: Replace with formatted display number
-  email: "contact@hafizshamirbaig.example", // TODO: Replace with real email address
+  whatsappNumber: "923103969340",
+  whatsappDisplay: "+92 310 3969340",
+  email: "shamirbaig75@gmail.com",
   teacherName: {
     ur: "حافظ شامیر بیگ",
     en: "Hafiz Shamir Baig",
